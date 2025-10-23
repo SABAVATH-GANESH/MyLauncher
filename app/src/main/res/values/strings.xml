@@ -1,0 +1,5 @@
+<resources>
+    <string name="app_name">MyLauncher</string>
+    <string name="home_background">Home Background</string>
+    <string name="app_icon">App Icon</string>
+</resources>
